@@ -1,0 +1,9 @@
+# Données CICIDS2017 : trop volumineuses pour le dépôt (voir README)
+processed/
+donnees_brutes/
+*.parquet
+*.zip
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.pytest_cache/
